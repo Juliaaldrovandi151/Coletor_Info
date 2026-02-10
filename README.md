@@ -1,35 +1,45 @@
-🏭 Coletor de Dados de Automação Industrial
+<div align="center">
+🏭✨ Coletor de Dados de Automação Industrial ✨🏭
 
-Projeto em Java que simula a leitura de um sensor de temperatura e verifica se os valores estão dentro dos limites seguros de operação.
+Simulação em Java de um sistema industrial para leitura e validação de temperatura, focado em lógica de programação aplicada à automação.
 
-🎯 Objetivo
+</div>
+🎯 Objetivo do Projeto
 
-Aplicar conceitos básicos de lógica de programação e automação industrial, como:
+Demonstrar de forma simples e visual:
 
-Coleta de dados
+📡 Coleta de dados de sensores
 
-Tratamento de valores
+🧮 Tratamento de valores
 
-Validação de segurança
+🛡️ Validação de limites de segurança
 
-Uso de métodos
+🧠 Uso de métodos em Java
 
-⚙️ Funcionamento
+⚙️ Como o Sistema Funciona
 
-Simula um sensor de temperatura (10°C a 100°C)
+🔥 Simula um sensor de temperatura (10°C a 100°C)
 
-Realiza 5 ciclos de leitura
+🔁 Executa 5 ciclos de leitura
 
-Valida se a temperatura está entre 20°C e 80°C
+📏 Verifica se o valor está entre 20°C e 80°C
 
-Exibe no console o status da operação
+🖥️ Exibe no console o estado da operação
 
-🧩 Métodos Utilizados
+🧩 Estrutura do Código
+Método	Função
+main()	Inicia o sistema e controla os ciclos
+lerSensor()	Simula a leitura do sensor
+validarDadosSeg()	Valida os níveis de segurança
+🧪 Exemplo de Status
 
-main() → inicia e controla o sistema
+✅ OPERAÇÃO NORMAL
 
-lerSensor() → simula a leitura do sensor
+⚠️ FORA DOS NÍVEIS DE SEGURANÇA
 
-validarDadosSeg() → valida os limites de segurança
+<div align="center">
 
-📘 Projeto didático, focado em estudos de automação e programação em Java. Simples, limpo e funcional.
+📘 Projeto didático para estudos de
+Automação Industrial + Java + Lógica de Programação
+
+</div>
